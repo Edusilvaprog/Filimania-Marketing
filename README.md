@@ -13,3 +13,6 @@ Gestão de marketing da Filimania Uniformes (Praia Grande/SP, com envio para tod
 | `.claude/skills/` | 95 skills de marketing, SEO local e humanização (MIT) |
 
 Para usar: clone o repositório, abra a pasta e rode `claude`.
+
+## Instalar no PC (Windows)
+Baixe `instalar-no-pc.bat` e dê dois cliques. Ele instala o Git se faltar, coloca o projeto em `Vídeos\Filimania-Marketing` (ou atualiza a pasta, se já existir) e abre o Claude Code nela.
