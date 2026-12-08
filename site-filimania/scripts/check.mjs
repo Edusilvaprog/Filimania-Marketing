@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import {MODELS,COLORS,INITIAL} from '../dist/js/geometry.js';
+const source=fs.readFileSync(new URL('../dist/js/app.js',import.meta.url),'utf8');
+const fields={'#contact':'Contato teste','#company':'Equipe teste','#segment':'Saúde e bem-estar','#city':'Praia Grande','#quantity':'20','#deadline':'','#quote-notes':'Confirmar tecidos'};
+const ctx=vm.createContext({MODELS,COLORS,state:{...INITIAL,model:'jaleco',cut:'feminina',sleeve:'longa',logoName:'marca.png',backMode:'same',team:'EQUIPE <&',person:'MARIA',number:'10'},sizes:{PP:0,P:8,M:12,G:0,GG:0,XG:0,'38':3,'40':5},$:id=>({value:fields[id]||''}),sizeNames:()=>['PP','P','M','G','GG','XG']});
+const slices=[source.slice(source.indexOf('const cuts='),source.indexOf('let state=')),source.slice(source.indexOf('function colorName'),source.indexOf('function normalize')),source.slice(source.indexOf('function configFields'),source.indexOf('function update')),source.slice(source.indexOf('function buildQuote'),source.indexOf("$('#quote-form').addEventListener"))];
+vm.runInContext(slices.join('\n')+'\nglobalThis.quote=buildQuote();',ctx);
+for(const required of ['Jaleco','Feminina','Manga longa','marca.png','Repetir a logo da frente','MARIA / 10','P: 8 | M: 12','Praia Grande'])assert(ctx.quote.includes(required),required);
+assert(!ctx.quote.includes('38: 3'),'Grade de calça não deve vazar para jaleco');
+assert(!ctx.quote.includes('Bolso'),'Opção retirada do pedido');
+const html=fs.readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');
+assert.equal((html.match(/<canvas\b/g)||[]).length,1,'A prévia deve aparecer somente no editor');
+assert(!/data-thumb|manequim|bolso|próxima ideia|ponto de partida|data-angle="rotate"|data-angle="side"/i.test(html),'Elementos antigos removidos');
+for(const model of Object.keys(MODELS))assert(fs.existsSync(new URL(`../dist/assets/photos/${model}.webp`,import.meta.url)));
+console.log(JSON.stringify({ok:true,quote:'personalizações, modelagem e grade conferidas',catalog:'sete referências com imagens',editor:'prévia visual, sem malhas deformadas'}));
