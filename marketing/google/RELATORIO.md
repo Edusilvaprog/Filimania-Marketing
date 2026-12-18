@@ -1,96 +1,93 @@
-# Google Perfil da Empresa: o que fazer (revisado em 18/12/2026)
+# Google Perfil da Empresa: o que a IA faz e o que é manual (18/12/2026)
 
-Este relatório se baseia em três fontes:
-- o levantamento de 17/12 (`coleta/respostas/2026-12-google.md`);
-- a pesquisa de posicionamento (`pesquisa/posicionamento-local.md` e `pesquisa/posicionamento-nacional.md`);
-- as regras do Google (`pesquisa/regras-google.md`).
+Base:
+- levantamento de 17/12 (`coleta/respostas/2026-12-google.md`);
+- pesquisa de posicionamento (`pesquisa/`);
+- o que a IA conectada ao perfil informou que consegue fazer.
 
-**Limite da pesquisa:** a rede desta sessão bloqueou o Google e os sites das concorrentes. Tudo foi levantado por resultados de busca, sem abrir as páginas. Por isso, as citações de concorrentes servem como referência de estrutura, não como cópia.
-
-## Quem faz o quê
-- **IA do Google (Gemini no perfil):** consegue redigir respostas a avaliações e posts, e mudar horário, contatos, links e fotos. Não há confirmação de que ela edite descrição, serviços ou categorias. Isso bate com o que você viu.
-- **Você, no painel** (pesquisa "Filimania Uniformes" logado → "Editar perfil"): descrição, serviços e categorias.
-
-## Como o nicho se posiciona (resumo da pesquisa)
-1. **Uma frase diz o que é e para quem.** É o padrão de 8 das 12 referências nacionais, por exemplo "Uniformes Personalizados para Empresas" (Vitrine) e "confecção especializada em uniformes empresariais…" (Comfort). Ninguém lista todos os produtos na apresentação.
-2. **Os segmentos aparecem nomeados**, de 2 a 4 na frase principal. A lista longa fica nas páginas internas, o que no Google corresponde a "Serviços".
-3. **As técnicas cabem em uma linha** ("bordado, silk e DTF"), sem explicação.
-4. **As pequenas deixam as regras do pedido visíveis:** mínimo, prazo e envio.
-5. **Anos de mercado são o argumento mais usado** (7 concorrentes locais). Por isso não diferencia. A Galgo, também de Praia Grande, já usa "mais de 20 anos".
-6. **Nenhuma concorrente da Baixada fala em envio para todo o Brasil.** Esse é o espaço livre da Filimania.
+**O que a IA consegue fazer**
+- **Consultar:** perfil, atributos, serviços, fotos, avaliações, postagens e desempenho.
+- **Alterar, com cartão de confirmação:** horários, site, atributos, redes sociais, links de ação, serviços, cardápio e postagens/fotos.
+- **Não consegue:** mudar descrição, categorias ou endereço, nem responder avaliações. Essas partes ficam com você, no painel.
 
 ---
 
-## Mudanças a fazer no painel (você)
+## PARTE A: a IA faz (copie os prompts)
 
-### 1. Descrição (substituir)
+### A1. Serviços: descrições curtas e acentos
+```
+No Perfil da Empresa "Filimania Uniformes", altere SOMENTE os serviços abaixo: troque a descrição e, onde indicado, corrija a acentuação do nome (sem mudar as palavras). Não apague nem crie serviços. Antes de confirmar, mostre uma tabela: nome atual | nome novo | descrição atual | descrição nova.
+
+1. Confecção de Uniformes Empresariais | Uniformes com a marca da sua empresa, em bordado ou estampa.
+2. Confecção de Uniformes Escolares | Uniformes escolares com o brasão ou logo da escola.
+3. Camisas Polo Personalizadas | Polos com logo bordada ou estampada.
+4. Camisetas Personalizadas para Eventos e Empresas | Camisetas para eventos, ações e equipes, em silk ou DTF.
+5. Uniformes Sociais e Administrativos | Camisas sociais, calças e vestidos em tricoline e two way.
+6. Uniformes Operacionais e Servicos Gerais → nome: Uniformes Operacionais e Serviços Gerais | Calças, camisas e jalecos em brim e malha PV.
+7. Uniformes para Condominios, Portaria e Limpeza → nome: Uniformes para Condomínios, Portaria e Limpeza | Uniformes para portaria, zeladoria e limpeza.
+8. Uniformes para Gastronomia, Padarias e Comercio → nome: Uniformes para Gastronomia, Padarias e Comércio | Aventais, camisetas e camisas em oxford e malha PV.
+9. Jalecos, Scrubs e Pijama Cirurgico → nome: Jalecos, Scrubs e Pijama Cirúrgico | Jalecos, scrubs e pijamas cirúrgicos em gabardine, two way e brim.
+10. Agasalhos, Moletons e Corta-Vento | Moletons, jaquetas e corta-ventos em tactel.
+11. Bordado, Silk Screen e DTF | Aplicação da sua marca no uniforme em bordado, silk screen ou DTF.
+```
+
+### A2. Link de ação do WhatsApp, com mensagem pronta
+```
+No Perfil da Empresa "Filimania Uniformes", altere SOMENTE os links de ação que hoje apontam para https://wa.me/5513981973731 (agendamento e WhatsApp) para:
+https://wa.me/5513981973731?text=Ol%C3%A1%21%20Vim%20pelo%20Google%20e%20quero%20um%20or%C3%A7amento%20de%20uniformes.
+Mostre antes e depois.
+```
+Com essa mensagem pronta, fica fácil identificar quem chegou pelo Google.
+
+### A3. Conferência (só leitura, depois de tudo)
+```
+Somente leitura: não altere nada no Perfil da Empresa "Filimania Uniformes". Mostre como está agora:
+1. Descrição (texto completo e nº de caracteres)
+2. Categoria principal e adicionais
+3. Serviços com descrições
+4. Endereço (visível ou oculto) e área de atendimento
+5. Horário, atributos de agendamento e retirada, links de ação
+6. Avaliações sem resposta (quantas)
+Aponte qualquer erro de acentuação.
+```
+
+---
+
+## PARTE B: você faz no painel
+Para abrir o painel: pesquise "Filimania Uniformes" no Google, logado na conta dona do perfil, e clique em **Editar perfil**. No app Google Maps, vá em **Você → Seu perfil da empresa**.
+
+### B1. Descrição (substituir)
 ```
 A Filimania Uniformes é uma confecção de uniformes personalizados em Praia Grande (SP), para empresas, escolas e times esportivos. A costura é feita aqui, e a marca do cliente é aplicada em bordado, silk ou DTF. Pedidos a partir de 10 peças. Atendemos a Baixada Santista e enviamos para todo o Brasil.
 ```
-- Tem cerca de 300 caracteres, e os primeiros 250 já dizem o que é, onde fica e para quem.
-- Não tem link nem preço. O Google proíbe links e pede foco na empresa, não em promoções.
-- A frase "a costura é feita aqui" é verdadeira. A personalização não é apresentada como própria.
+O texto tem 301 caracteres, sem link e sem preço. Os primeiros 250 já dizem o que é a empresa, onde fica e para quem trabalha.
 
-### 2. Serviços: manter os nomes, encurtar as descrições
-| Serviço | Descrição |
-|---|---|
-| Confecção de Uniformes Empresariais | Uniformes com a marca da sua empresa, em bordado ou estampa. |
-| Confecção de Uniformes Escolares | Uniformes escolares com o brasão ou logo da escola. |
-| Camisas Polo Personalizadas | Polos com logo bordada ou estampada. |
-| Camisetas Personalizadas para Eventos e Empresas | Camisetas para eventos, ações e equipes, em silk ou DTF. |
-| Uniformes Sociais e Administrativos | Camisas sociais, calças e vestidos em tricoline e two way. |
-| Uniformes Operacionais e Serviços Gerais | Calças, camisas e jalecos em brim e malha PV. |
-| Uniformes para Condomínios, Portaria e Limpeza | Uniformes para portaria, zeladoria e limpeza. |
-| Uniformes para Gastronomia, Padarias e Comércio | Aventais, camisetas e camisas em oxford e malha PV. |
-| Jalecos, Scrubs e Pijama Cirúrgico | Jalecos, scrubs e pijamas cirúrgicos em gabardine, two way e brim. |
-| Agasalhos, Moletons e Corta-Vento | Moletons, jaquetas e corta-ventos em tactel. |
-| Bordado, Silk Screen e DTF | Aplicação da sua marca no uniforme em bordado, silk screen ou DTF. |
+### B2. Responder às 4 avaliações sem resposta
+Vá em **Avaliações** e responda cada uma com um texto diferente:
+- Obrigado pela avaliação! Conte com a gente nos próximos pedidos. Equipe Filimania
+- Muito obrigado pelas 5 estrelas! Até o próximo pedido. Equipe Filimania
+- Obrigado pela confiança! Para reposição ou peças novas, é só chamar no WhatsApp. Equipe Filimania
 
-Corrija também os acentos dos nomes: Serviços, Condomínios, Comércio, Cirúrgico.
+### B3. Pedir avaliações novas
+Não há nenhuma avaliação nova em 12 meses. Em **Pedir avaliações**, copie o link e mande para os clientes recentes, sem oferecer brinde e sem escolher só os satisfeitos:
+```
+Oi, {nome}! Aqui é da Filimania. Se os uniformes ficaram como vocês queriam, deixe uma avaliação no Google? Leva 1 minuto: {link}. Obrigado!
+```
 
-### 3. Categorias
-- **Principal: manter "Loja de uniformes".** É o termo das buscas reais do perfil ("loja de uniforme praia grande").
-- **"Loja de camisetas personalizadas": manter.**
-- **"Serviço de bordados": depende da pergunta 2.** O Google pede que a categoria complete a frase "esta empresa É um…". Se o bordado é feito só por parceiro e ninguém procura a Filimania apenas para bordar, essa categoria é discutível.
+### B4. Categorias (depende da pergunta 2)
+- **Manter:** Loja de uniformes, como principal, e Loja de camisetas personalizadas.
+- **Serviço de bordados:** sai se a Filimania não aceitar pedido só de bordado.
 
-### 4. Endereço: depende da pergunta 1
-A regra do Google diz que, se ninguém atende clientes no endereço, ele deve ficar oculto e o perfil deve mostrar só a área de atendimento. Endereço visível num negócio sem atendimento é causa comum de suspensão (fonte secundária).
-- **Se o cliente pode retirar pedidos no local** (o perfil marca "Retirada na loja: sim"): mantenha o endereço e o atributo "Necessário fazer agendamento".
-- **Se ninguém vai ao local:** oculte o endereço e mantenha só a área de atendimento, que hoje já lista as cidades da Baixada.
-
-### 5. Recesso: não mexer
-O "horário especial" do Google só cobre fechamentos de até 6 dias. O recesso tem 11 dias, o que exigiria marcar "Temporariamente fechado", e isso não compensa. Como o WhatsApp segue respondendo, a decisão é não alterar nada.
-
-### 6. Avaliações: fazer com a IA (prompt abaixo)
-Hoje são 4 avaliações sem resposta. Depois disso, peça avaliações aos clientes recentes. O link fica no painel, em "Pedir avaliações".
+### B5. Endereço (depende da pergunta 1)
+- **Se o cliente retira pedidos no local, com hora marcada:** não mexer.
+- **Se ninguém vai ao local:** em **Localização**, ocultar o endereço e manter a área de atendimento da Baixada. É regra do Google, e o descumprimento pode suspender o perfil.
 
 ---
 
-## Prompt 1: responder às avaliações (para a IA do Google)
-```
-No Perfil da Empresa "Filimania Uniformes", responda somente às avaliações que estão SEM resposta. Não altere respostas existentes nem qualquer outra informação do perfil.
-Use um destes textos por avaliação, sem repetir o mesmo em sequência, e assine "Equipe Filimania":
+## Não fazer agora
+- **Recesso no horário especial:** o Google cobre no máximo 6 dias seguidos. O recesso tem 11, e o WhatsApp continua atendendo.
+- **Postagens no Google:** voltam depois, com fotos reais dos clientes.
 
-A) Obrigado pela avaliação! Conte com a gente nos próximos pedidos.
-B) Muito obrigado pelas 5 estrelas! Até o próximo pedido.
-C) Obrigado pela confiança! Para reposição ou peças novas, é só chamar no WhatsApp.
-
-No final, mostre uma tabela: data da avaliação | estrelas | resposta publicada | status (publicada ou em análise).
-```
-
-## Prompt 2: conferência (só leitura, depois das mudanças)
-```
-Somente leitura: não altere nada no Perfil da Empresa "Filimania Uniformes".
-Mostre exatamente como está agora:
-1. Descrição (texto completo e número de caracteres)
-2. Categoria principal e adicionais
-3. Lista de serviços com as descrições
-4. Endereço: visível ou oculto; área de atendimento
-5. Horário normal e atributos de agendamento e retirada
-6. Quantas avaliações estão sem resposta e as respostas publicadas hoje
-Aponte qualquer campo com erro de acentuação.
-```
-
-## Perguntas antes de fechar
-1. O cliente pode ir ao endereço retirar o pedido, com hora marcada, ou ninguém vai ao local?
-2. A Filimania aceita pedido só de bordado, em peça que o cliente já tem, ou o bordado vem sempre junto com uniforme feito por ela?
+## Perguntas
+1. O cliente pode ir ao endereço retirar o pedido com hora marcada, ou ninguém vai ao local?
+2. A Filimania aceita pedido só de bordado, numa peça que o cliente já tem?
