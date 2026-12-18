@@ -18,6 +18,10 @@ Arquivo compartilhado por todos os agentes de marketing. Atualize aqui quando o 
 ## Regras de conteúdo
 - Nunca inventar preço, número, depoimento, certificação ou cliente.
 - Imagens geradas por IA são **conceituais** e devem ser sinalizadas como tal. Não podem parecer produto fabricado.
+- **Nenhuma pessoa gerada por IA**, em nenhum canal. Pessoas só em foto real, com autorização.
+- Marca de cliente fictícia (ex.: "VOLTLUZ") só com o selo "Simulação de personalização".
+- No Google Perfil da Empresa, **só foto real**, com ajuste leve.
+- Texto e logo da Filimania são aplicados no Canva. A IA gera só a foto. Padrões em `marketing/marca/identidade-visual.md` e `marketing/prompts/`.
 - Não afirmar que uniforme comum é EPI. Não usar "sem direito de arrependimento" em textos.
 - Até 5 hashtags por post. A palavra-chave vai na primeira linha da legenda.
 

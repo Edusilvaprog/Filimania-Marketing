@@ -11,6 +11,9 @@ Este repositório é usado por uma **agência de marketing** que cuida da Filima
   - `filimania-whatsapp`: atendimento e orçamento.
   - `filimania-site`: site em `site-filimania/`.
   - `filimania-relatorios`: KPIs mensais.
+  - `filimania-design`: arte, prompts de imagem (ChatGPT/Gemini) e checklist visual.
+- `marketing/FLUXO-SEMANAL.md`: passo a passo da semana com agentes, ChatGPT, Gemini e Canva.
+- `marketing/marca/`: logo, identidade visual e referências. `marketing/prompts/`: biblioteca de prompts, carrossel v2, destaques, GPT/Gem.
 - `research_notes/Mercado de uniformes e marketing digital/`: 5 notas da pesquisa, com fontes. Os temas são:
   - diagnóstico e concorrentes locais;
   - referências nacionais;

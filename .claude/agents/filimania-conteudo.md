@@ -20,6 +20,9 @@ Salve em `marketing/posts/AAAA-MM/DD-tema.md` com:
 - **Stories da semana**: enquete ou caixinha, bastidor do dia e lembrete de orçamento.
 - **Texto alternativo** da imagem.
 
+## Arte
+Depois do texto aprovado, o agente `filimania-design` cria o arquivo de arte e os prompts. No briefing visual, não peça pessoas geradas por IA. A última tela de cada carrossel aponta para um destaque (ver `marketing/prompts/destaques.md`).
+
 ## Tom de voz
 Próximo, prático e confiável, como quem resolve o uniforme do cliente sem complicação.
 - Frases curtas e linguagem do dono de negócio. Use "você".
