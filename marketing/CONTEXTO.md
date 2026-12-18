@@ -13,7 +13,13 @@ Arquivo compartilhado por todos os agentes de marketing. Atualize aqui quando o 
 - Contato comercial: WhatsApp +55 13 98197-3731 (wa.me/5513981973731). Instagram @filimania_uniformes.
 
 ## A confirmar com o cliente (não publicar como fato até confirmar)
-- CNPJ; horário (o Google diz seg–sex 9h–17h); recesso de fim de ano; se "Rua Mario Ianelli, 151" foi endereço da Filimania; se filimania.com.br está no ar.
+- CNPJ.
+
+## Confirmado em 18/12/2026
+- Horário: seg–sex 9h–17h. Atendimento só pelo WhatsApp (agendamento necessário).
+- Recesso: fechado de 24/12/2026 a 03/01/2027, volta 04/01; WhatsApp responde durante o recesso.
+- "Rua Mario Ianelli, 151" nunca foi endereço da Filimania.
+- Site: fica para depois.
 - Pedido mínimo, prazo de produção, técnicas disponíveis (bordado, silk, DTF, sublimação), formas de pagamento, frete.
 - Tempo de mercado ("mais de 20 anos" aparece no site Wix) e relação com a marca antiga "Silk Mania".
 - Clientes que autorizam aparecer em posts (fotos, logo, depoimento).
