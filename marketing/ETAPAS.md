@@ -10,7 +10,7 @@ Marque cada item quando terminar. Não avance de etapa com pendências da anteri
 - [ ] Pedido mínimo e prazo médio de produção, **só se quiserem divulgar**
 - [ ] Quem aprova os posts (nome e WhatsApp)
 - [ ] Acesso de administrador ao Instagram (Central de Contas da Meta) e ao Perfil da Empresa no Google (Pessoas e acesso)
-- [ ] O **relatório do Muse** enviado para análise. Ele vira o diagnóstico de base do perfil.
+- [ ] Coleta de dados: rodar `coleta/prompt-muse-instagram.md` no Muse e `coleta/prompt-google-perfil.md` na IA do Google, e colar as respostas em `coleta/respostas/`. Elas viram o diagnóstico de base.
 
 ## Etapa 1: perfil do Instagram (uma vez só)
 - [ ] Foto de perfil com o símbolo do logo (agulha), legível no círculo
