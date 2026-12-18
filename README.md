@@ -5,11 +5,13 @@ Gestão de marketing da Filimania Uniformes (Praia Grande/SP, com envio para tod
 | Pasta | Conteúdo |
 |---|---|
 | `CLAUDE.md` | Contexto lido automaticamente pelo Claude Code |
-| `marketing/` | Contexto da conta, calendários, posts, kits de Google e WhatsApp, relatórios |
-| `reports/` | Pesquisa de mercado consolidada e plano |
-| `research_notes/` | Notas da pesquisa, com fontes |
+| `marketing/` | Contexto, padrão, etapas, clientes, prompts, marca, kits de Google e WhatsApp, relatórios |
+| `marketing/PADRAO.md` | Padrão de posts em vigor |
+| `marketing/ETAPAS.md` | Ordem de trabalho, etapa por etapa |
+| `marketing/clientes/` | Uma pasta por empresa parceira (ficha, fotos, slides, legenda) |
+| `arquivo/` | Plano antigo, só como histórico. **Não usar como fonte.** |
 | `site-filimania/` | Site estático (revisão 4) |
-| `.claude/agents/` | 6 agentes: estrategista, conteúdo, Google local, WhatsApp, site e relatórios |
+| `.claude/agents/` | 7 agentes: estrategista, conteúdo, design, Google local, WhatsApp, site e relatórios |
 | `.claude/skills/` | 95 skills de marketing, SEO local e humanização (MIT) |
 
 Para usar: clone o repositório, abra a pasta e rode `claude`.

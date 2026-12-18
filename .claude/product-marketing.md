@@ -1,6 +1,6 @@
 # Contexto de produto e marketing (lido pelas skills `social` e `copywriting`)
 
-Leia `marketing/CONTEXTO.md` (fatos confirmados e regras) e `reports/Mercado de uniformes e marketing digital.md` (personas, tom de voz, padrões por canal). Esses arquivos são a fonte de verdade da conta Filimania Uniformes.
+Leia `marketing/CONTEXTO.md` (fatos confirmados e regras) e `marketing/PADRAO.md` (padrão de posts, termos a evitar). Esses arquivos são a fonte de verdade da conta Filimania Uniformes.
 
 Resumo:
 - **Produto:** uniformes personalizados (camiseta, polo, camisa, jaleco, scrub, avental, calça, casaco). Costura própria, com bordado e estampa feitos por parceiros.

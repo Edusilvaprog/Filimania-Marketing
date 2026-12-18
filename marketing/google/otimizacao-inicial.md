@@ -3,7 +3,7 @@
 Guia para executar uma vez, na fase de padronização do plano de 90 dias (dias 11 a 20). Depois disso, o perfil segue a rotina mensal em `marketing/google/AAAA-MM.md`.
 
 - Preparado em: 08/12/2026
-- Base: `marketing/CONTEXTO.md` e a seção "Google Perfil da Empresa" de `reports/Mercado de uniformes e marketing digital.md`
+- Base: `marketing/CONTEXTO.md` e `marketing/PADRAO.md`
 - Convenção: `[CONFIRMAR: ...]` marca dado que só o cliente pode dar. Nada com essa marca vai para o perfil antes da resposta.
 
 O link do Maps (share.google/89vKFS60oMnMo0WL7) não abriu na pesquisa por bloqueio de rede, então este guia não sabe como o perfil está hoje. A primeira etapa é preencher a coluna "Hoje" da auditoria abaixo, com o painel aberto.
@@ -355,7 +355,6 @@ O link de compartilhamento do Maps não abre para leitura automática. Peça ao 
 
 ## Fontes
 
-- Relatório da agência: `reports/Mercado de uniformes e marketing digital.md`, seção "Google Perfil da Empresa"
 - Google: escolha de categoria, [support.google.com/business/answer/7249669](https://support.google.com/business/answer/7249669)
 - Google: área de atendimento, [support.google.com/business/answer/9157481](https://support.google.com/business/answer/9157481)
 - Google: conteúdo proibido em avaliações, [support.google.com/business/answer/7400114](https://support.google.com/business/answer/7400114?hl=en)

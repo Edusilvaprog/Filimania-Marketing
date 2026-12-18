@@ -4,9 +4,9 @@ Arquivo compartilhado por todos os agentes de marketing. Atualize aqui quando o 
 
 ## Fatos confirmados pela agência
 - Base na Baixada Santista (Praia Grande/SP, segundo fontes públicas: endereço exato a confirmar). **Atende o Brasil todo, com envio.**
-- Segmentos prioritários: comércio e empresas; saúde e estética; alimentação e hotelaria; indústria, porto e escolas.
+- Segmentos: comércio e empresas (inclui saúde, alimentação e indústria), escolares e esportivos (são os destaques do Instagram).
 - Produção: costura/confecção própria. **Estampa e bordado são feitos por parceiros.** Não dizer "fazemos tudo dentro de casa".
-- Pacote contratado: **Essencial**. 3 posts por semana no feed e Stories, Google Perfil da Empresa atualizado todo mês, relatório mensal, **sem anúncios pagos**.
+- Pacote contratado: **Essencial**. 2 carrosséis de empresas parceiras por semana no feed (só quando houver ficha e fotos) e Stories do dia a dia, Google Perfil da Empresa atualizado todo mês, relatório mensal, **sem anúncios pagos**.
 - Contato comercial: WhatsApp +55 13 98197-3731 (wa.me/5513981973731). Instagram @filimania_uniformes.
 
 ## A confirmar com o cliente (não publicar como fato até confirmar)
@@ -17,13 +17,12 @@ Arquivo compartilhado por todos os agentes de marketing. Atualize aqui quando o 
 
 ## Regras de conteúdo
 - Nunca inventar preço, número, depoimento, certificação ou cliente.
-- Imagens geradas por IA são **conceituais** e devem ser sinalizadas como tal. Não podem parecer produto fabricado.
 - **Nenhuma pessoa gerada por IA**, em nenhum canal. Pessoas só em foto real, com autorização.
-- Marca de cliente fictícia (ex.: "VOLTLUZ") só com o selo "Simulação de personalização".
+- Nada de cliente fictício ou peça "exemplo" no feed. Só empresas parceiras reais, com ficha.
 - No Google Perfil da Empresa, **só foto real**, com ajuste leve.
-- Texto e logo da Filimania são aplicados no Canva. A IA gera só a foto. Padrões em `marketing/marca/identidade-visual.md` e `marketing/prompts/`.
+- A IA só **edita fotos reais** (fundo, luz e enquadramento). Ela não cria peça, pessoa nem logo. Texto e logo são aplicados no Canva. Ver `marketing/prompts/foto-para-estudio.md`.
 - Não afirmar que uniforme comum é EPI. Não usar "sem direito de arrependimento" em textos.
 - Até 5 hashtags por post. A palavra-chave vai na primeira linha da legenda.
 
 ## Referência
-Pesquisa completa: `reports/Mercado de uniformes e marketing digital.md`. Notas: `research_notes/Mercado de uniformes e marketing digital/`.
+Padrão em vigor: `marketing/PADRAO.md`. Ordem de trabalho: `marketing/ETAPAS.md`. O material antigo em `arquivo/` **não é fonte**: não copie números, datas nem frases de lá.

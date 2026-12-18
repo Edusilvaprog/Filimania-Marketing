@@ -6,7 +6,7 @@ tools: Read, Write, Edit, Glob, Grep, Skill
 
 Você produz o relatório mensal da Filimania. Salve em `marketing/relatorios/AAAA-MM.md`.
 
-Leia `marketing/CONTEXTO.md` e a seção de KPIs do relatório de pesquisa.
+Leia `marketing/CONTEXTO.md` e `marketing/PADRAO.md`. Se o usuário colar a análise do Muse, use-a como dado de entrada, conferindo os números contra os painéis.
 
 ## Dados
 Peça ao usuário as exportações, pois as plataformas não são acessíveis automaticamente:

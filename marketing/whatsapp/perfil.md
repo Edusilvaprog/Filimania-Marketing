@@ -1,7 +1,7 @@
 # WhatsApp Business: perfil comercial e configuração no app
 
 Número: +55 13 98197-3731 (wa.me/5513981973731)
-Base: `marketing/CONTEXTO.md` e a seção de WhatsApp do relatório `reports/Mercado de uniformes e marketing digital.md`.
+Base: `marketing/CONTEXTO.md`.
 
 Tudo que estiver como `[A CONFIRMAR]` fica em branco no app até a Filimania confirmar. Não publique nenhum valor provisório.
 
